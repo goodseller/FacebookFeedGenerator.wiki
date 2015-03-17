@@ -3,9 +3,7 @@ Welcome to the FacebookFeedGenerator wiki!
 ---
 
 Sources:
-
-https://github.com/zeroclipboard/zeroclipboard
-
+http://mgcrea.github.io/angular-strap/
 https://www.facebook.com/feeds/page.php?format=rss20&id=75545394156
 
 https://graph.facebook.com/https://www.facebook.com/hk.nextmedia?fref=nf
